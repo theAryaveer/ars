@@ -1,0 +1,105 @@
+{
+    "cities": [
+      {
+        "city": "Delhi",
+        "airport": "Indira Gandhi International Airport"
+      },
+      {
+        "city": "Mumbai",
+        "airport": "Chhatrapati Shivaji Maharaj International Airport"
+      },
+      {
+        "city": "Bangalore",
+        "airport": "Kempegowda International Airport"
+      },
+      {
+        "city": "Chennai",
+        "airport": "Chennai International Airport"
+      },
+      {
+        "city": "Kolkata",
+        "airport": "Netaji Subhas Chandra Bose International Airport"
+      },
+      {
+        "city": "Hyderabad",
+        "airport": "Rajiv Gandhi International Airport"
+      },
+      {
+        "city": "Ahmedabad",
+        "airport": "Sardar Vallabhbhai Patel International Airport"
+      },
+      {
+        "city": "Pune",
+        "airport": "Pune Airport"
+      },
+      {
+        "city": "Jaipur",
+        "airport": "Jaipur International Airport"
+      },
+      {
+        "city": "Lucknow",
+        "airport": "Chaudhary Charan Singh International Airport"
+      },
+      {
+        "city": "Kochi",
+        "airport": "Cochin International Airport"
+      },
+      {
+        "city": "Goa",
+        "airport": "Goa International Airport"
+      },
+      {
+        "city": "Varanasi",
+        "airport": "Lal Bahadur Shastri International Airport"
+      },
+      {
+        "city": "Bhubaneswar",
+        "airport": "Biju Patnaik International Airport"
+      },
+      {
+        "city": "Guwahati",
+        "airport": "Lokpriya Gopinath Bordoloi International Airport"
+      },
+      {
+        "city": "Thiruvananthapuram",
+        "airport": "Trivandrum International Airport"
+      },
+      {
+        "city": "Chandigarh",
+        "airport": "Chandigarh Airport"
+      },
+      {
+        "city": "Indore",
+        "airport": "Devi Ahilya Bai Holkar Airport"
+      },
+      {
+        "city": "Amritsar",
+        "airport": "Sri Guru Ram Dass Jee International Airport"
+      },
+      {
+        "city": "Visakhapatnam",
+        "airport": "Visakhapatnam International Airport"
+      },
+      {
+        "city": "Ranchi",
+        "airport": "Birsa Munda Airport"
+      },
+      {
+        "city": "Coimbatore",
+        "airport": "Coimbatore International Airport"
+      },
+      {
+        "city": "Nagpur",
+        "airport": "Dr. Babasaheb Ambedkar International Airport"
+      },
+      {
+        "city": "Patna",
+        "airport": "Jay Prakash Narayan International Airport"
+      },
+      {
+        "city": "Srinagar",
+        "airport": "Sheikh ul-Alam International Airport"
+      }
+    ]
+  }
+  
